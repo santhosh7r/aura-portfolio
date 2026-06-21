@@ -91,13 +91,13 @@ const Footer = ({
             
             <div className="flex items-center gap-4">
                 <a 
-                  href="https://webzystudios.com" 
+                  href="https://withwebzy.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="relative group py-2"
                 >
                   <span className="font-league font-bold text-xs md:text-lg text-white tracking-[0.3em] uppercase transition-all duration-300 group-hover:text-neutral-400">
-                    WEBSITE BY <span className="text-white">WEBZY STUDIOS</span>
+                    WEBSITE BY <span className="text-white">WEBZY</span>
                   </span>
                   <div className="absolute bottom-0 left-0 w-full h-[1px] bg-white transform origin-left transition-transform duration-500 scale-x-100 group-hover:scale-x-50" />
                   <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-2/3 h-4 bg-white/20 blur-md opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
